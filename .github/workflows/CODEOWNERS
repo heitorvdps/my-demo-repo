@@ -1,0 +1,9 @@
+# default owner for everything
+*                       @heitorvdps
+
+# service-specific owners
+/backend/               @ak-acieslik
+/frontend/              @spindev-copilot
+
+# CI/CD and repo configuration
+/.github/               @spindev
