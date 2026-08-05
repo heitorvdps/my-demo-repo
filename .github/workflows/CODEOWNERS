@@ -3,7 +3,7 @@
 
 # service-specific owners
 /backend/               @ak-cieslik
-/frontend/              @spindev-copilot
+/frontend/              @heitorvdps
 
 # CI/CD and repo configuration
-/.github/               @spindev
+/.github/               @heitorvdps
