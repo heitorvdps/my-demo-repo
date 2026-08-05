@@ -2,7 +2,7 @@
 *                       @heitorvdps
 
 # service-specific owners
-/backend/               @ak-acieslik
+/backend/               @ak-cieslik
 /frontend/              @spindev-copilot
 
 # CI/CD and repo configuration
